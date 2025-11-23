@@ -1,7 +1,6 @@
 import 'package:dsw54395/utils/app_colors.dart';
 import 'package:dsw54395/utils/app_images.dart';
 import 'package:dsw54395/utils/app_texts.dart';
-import 'package:dsw54395/utils/app_texts.dart';
 import 'package:dsw54395/views/register/register_view.dart';
 import 'package:flutter/material.dart';
 import 'package:dsw54395/views/widgets/basic_text_form_field.dart';
@@ -37,7 +36,7 @@ class _LoginViewState extends State<LoginView> {
                   //obscureText: true,
                 ), // Password
                 ElevatedButton(
-                  child: const Text('Open route'),
+                  child: const Text('Zaloguj się'),
                   onPressed: () {
                     Navigator.push(
                       context,
